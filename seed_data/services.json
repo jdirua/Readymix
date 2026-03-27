@@ -1,0 +1,20 @@
+[{
+    "id": "concrete-supply",
+    "name": "Concrete Supply",
+    "description": "We provide a reliable supply of high-quality concrete to your project site. Our fleet of modern trucks ensures timely delivery.",
+    "items": [
+      "On-site mixing",
+      "Pump services",
+      "Testing and quality control"
+    ]
+  },
+  {
+    "id": "equipment-hire",
+    "name": "Equipment Hire",
+    "description": "We offer a range of construction equipment for hire, including concrete pumps, mixers, and testing equipment.",
+    "items": [
+      "Concrete pumps",
+      "Mixers",
+      "Testing equipment"
+    ]
+}]

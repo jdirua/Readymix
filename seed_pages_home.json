@@ -1,0 +1,14 @@
+{
+  "id": "home",
+  "title": "Home",
+  "content": "Welcome to PNG Ready Mix. We are the leading supplier of ready-mix concrete and aggregates in Papua New Guinea. With a commitment to quality and service, we are your trusted partner for projects of any scale.",
+  "hero": {
+    "title": "Building a Stronger Future for Papua New Guinea",
+    "subtitle": "Your Partner in Construction Excellence",
+    "stats": [
+      { "label": "Years of Experience", "value": "25+" },
+      { "label": "Successful Projects", "value": "1,200+" },
+      { "label": "Satisfied Clients", "value": "500+" }
+    ]
+  }
+}

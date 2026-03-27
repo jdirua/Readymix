@@ -1,0 +1,23 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    
+    // Allow admins to read and write to the entire database
+    function isAdmin() {
+      return request.auth.token.email != null && request.auth.token.email.matches('.*@yourdomain.com$');
+    }
+
+    match /{document=**} {
+      allow read, write: if isAdmin();
+    }
+
+    // Grant read-only access to specific collections for all users
+    match /contact-submissions/{docId} {
+      allow read: if true;
+    }
+
+    match /quote-requests/{docId} {
+      allow read: if true;
+    }
+  }
+}

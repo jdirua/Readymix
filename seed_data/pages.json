@@ -1,0 +1,27 @@
+[{
+    "id": "home",
+    "title": "Reliable Concrete Solutions for a Stronger PNG",
+    "stats": [
+      {
+        "value": "20+",
+        "label": "Years in Business"
+      },
+      {
+        "value": "1 Million+",
+        "label": "Cubic Meters Poured"
+      },
+      {
+        "value": "100+",
+        "label": "Satisfied Clients"
+      }
+    ]
+  },
+  {
+    "id": "about",
+    "history": "Founded in 2004, PNG Readymix has grown to become a leading supplier of concrete and construction materials in Papua New Guinea. Our commitment to quality and service has been the foundation of our success.",
+    "values": [
+      "Quality",
+      "Reliability",
+      "Customer Satisfaction"
+    ]
+}]

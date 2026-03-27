@@ -1,0 +1,22 @@
+[{
+    "id": "lae",
+    "city": "Lae",
+    "province": "Morobe",
+    "description": "Our Lae branch serves the Momase region with a full range of concrete and construction solutions.",
+    "services": ["Concrete Supply", "Equipment Hire"],
+    "coordinates": {
+      "latitude": -6.722,
+      "longitude": 146.996
+    }
+  },
+  {
+    "id": "port-moresby",
+    "city": "Port Moresby",
+    "province": "National Capital District",
+    "description": "Our Port Moresby branch is the hub of our operations in the Southern region, providing top-quality products and services.",
+    "services": ["Concrete Supply", "Equipment Hire"],
+    "coordinates": {
+      "latitude": -9.443,
+      "longitude": 147.180
+    }
+}]

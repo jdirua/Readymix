@@ -1,0 +1,8 @@
+{
+  "id": "standard-concrete-mixes",
+  "name": "Standard Concrete Mixes",
+  "description": "Our standard concrete mixes are designed for a wide range of applications, from residential slabs to commercial foundations. We offer a variety of strengths to meet your specific project requirements.",
+  "strength": "20-40 MPa",
+  "applications": "Slabs, footings, driveways, footpaths",
+  "category": "Standard"
+}

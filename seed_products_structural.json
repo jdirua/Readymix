@@ -1,0 +1,8 @@
+{
+  "id": "structural-concrete-mixes",
+  "name": "Structural Concrete Mixes",
+  "description": "For projects that require high-strength and durable concrete, our structural mixes are the ideal solution. These mixes are designed for use in columns, beams, and other structural elements.",
+  "strength": "50-80 MPa",
+  "applications": "High-rise buildings, bridges, infrastructure projects",
+  "category": "High-Strength"
+}

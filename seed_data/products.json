@@ -1,0 +1,16 @@
+[{
+    "id": "standard-concrete-mixes",
+    "name": "Standard Concrete Mixes",
+    "description": "Our standard concrete mixes are designed for a wide range of applications, from residential to commercial projects. We offer a variety of strengths to meet your specific needs.",
+    "strength": "20-40 MPa",
+    "applications": ["Foundations", "Slabs", "Pavements"],
+    "category": "Concrete Mixes"
+  },
+  {
+    "id": "structural-concrete",
+    "name": "Structural Concrete",
+    "description": "For projects that require high-strength and durable concrete, our structural concrete is the ideal solution. It is designed to meet the most demanding engineering specifications.",
+    "strength": "50+ MPa",
+    "applications": ["High-rise buildings", "Bridges", "Infrastructure projects"],
+    "category": "Concrete Mixes"
+}]
